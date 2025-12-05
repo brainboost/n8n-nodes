@@ -31,7 +31,7 @@
   },
   "main": "index.js",
   "scripts": {
-    "build": "tsc && mkdir -p dist/nodes/agents/RecursiveLanguageModel",
+    "build": "tsc && node ../scripts/copy-assets.js --ensure dist/nodes/agents/RecursiveLanguageModel",
     "dev": "tsc --watch",
     "format": "prettier nodes --write",
     "lint": "eslint nodes",
@@ -48,7 +48,7 @@
     ]
   },
   "devDependencies": {
-    "@types/node": "^20.11.0",
+    "@types/node": "^22.18.11",
     "@typescript-eslint/parser": "^6.19.0",
     "eslint": "^8.56.0",
     "eslint-plugin-n8n-nodes-base": "^1.16.1",
@@ -64,4 +64,3 @@
     "vm2": "^3.9.19"
   }
 }
-
