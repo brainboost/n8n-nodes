@@ -14,7 +14,7 @@
     "n8n-nodes-recursive-language-model"
   ],
   "scripts": {
-    "build:all": "turbo run build",
+    "build:all": "node scripts/run-build-all.js",
     "build": "pnpm -r run build",
     "dev": "turbo run dev",
     "lint": "turbo run lint",
@@ -75,7 +75,7 @@
   },
   "devDependencies": {
     "@changesets/cli": "^2.29.4",
-    "@types/node": "^20.11.0",
+    "@types/node": "^22.18.11",
     "@typescript-eslint/eslint-plugin": "^6.21.0",
     "@typescript-eslint/parser": "^6.21.0",
     "eslint": "^8.57.0",
